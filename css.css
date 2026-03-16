@@ -1,0 +1,25 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#eredmeny {
+    text-align: center;
+    font-weight: bold;
+}
+
+#keret {
+    padding: 30px;
+    border-radius: 15px;
+}
